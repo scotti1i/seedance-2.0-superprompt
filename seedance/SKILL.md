@@ -6,6 +6,8 @@ argument-hint: <natural-language request> | lint <prompt> | fix <prompt> [--mode
 
 # /seedance - Seedance 2.0 Prompt Engineer
 
+By [Scott at SCTCamp](https://sctcamp.com/en/about).
+
 Turn a sentence into a production-grade Seedance 2.0 prompt. Zero CLI
 dependency — output is text that pastes cleanly into any Seedance client.
 
